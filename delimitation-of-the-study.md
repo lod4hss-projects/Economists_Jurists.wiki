@@ -1,4 +1,6 @@
-# Economist
+It's important to define a population boundaries, to distinguish who is inside and outside of the definition of economist and jurist and correctly request the endpoints SPARQL.
+
+# Economist
 
 We will start by defining _economist_. First of all, we can read the definition of the Cambridge dictionary:
 
