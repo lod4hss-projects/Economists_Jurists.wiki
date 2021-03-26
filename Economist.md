@@ -1,4 +1,3 @@
-## Economist
 We will start by defining _economist_. First of all, we can read the definition of the Cambridge dictionary:
 
 “a person who studies or has a special knowledge of economics.” ([Cambridge dictionary - economist](https://dictionary.cambridge.org/dictionary/english/economist))
@@ -14,6 +13,6 @@ It's also interesting to see the definition given by Wikipedia (because a part o
 
 The Wikipedia definition of economics is more clear: 
 
-    “Economics is the social science that studies how people interact with value; in particular, the production, distribution, and consumption of goods and services . ([Wikipedia en - Economics](https://en.wikipedia.org/wiki/Economics)
+“Economics is the social science that studies how people interact with value; in particular, the production, distribution, and consumption of goods and services . ([Wikipedia en - Economics](https://en.wikipedia.org/wiki/Economics)
 
 Now, we will use only the term of economics and in french _économie_ as a scientific discipline. Likewise, in french there is a opposition between _économie politique_ (political economics) and _économie domestique_ (consumer economics). While in english, the consumer economics is a branch of economics and the political economics a distinct discipline.
