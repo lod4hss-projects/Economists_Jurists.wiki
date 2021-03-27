@@ -14,7 +14,7 @@ We can repeat the same procedure for the definition of "economics":
 
 By this definition, we can say that the "economist" is someone who is a specialist of the system above (even if other definitions are given, this one is the best for us).
 
-It's also interesting to see the definition given on Wikipedia (because part of our data comes from it). We can notice that there is a distinction between the term "economics" ([Wikipedia en - Economics](https://en.wikipedia.org/wiki/Economics)) and the term "economy" ([Wikipedia en - Economy](https://en.wikipedia.org/wiki/Economy)). This distinction is also in French but without a different word to distinguish them. In French, we have the word "_économie_" ([Wikipedia fr - économie (disclipline)](https://fr.wikipedia.org/wiki/%C3%89conomie_(discipline))) as a scientific discipline and _économie_ as an area ([Wikipedia fr - économie (disclipline)](https://fr.wikipedia.org/wiki/%C3%89conomie_(activit%C3%A9_humaine))).
+It's also interesting to see the definition given on Wikipedia (since part of our data comes from it). We can notice that there is a distinction between the term "economics" ([Wikipedia en - Economics](https://en.wikipedia.org/wiki/Economics)) and the term "economy" ([Wikipedia en - Economy](https://en.wikipedia.org/wiki/Economy)). This distinction is also in French but without a different word to distinguish them. In French, we have the word "_économie_" ([Wikipedia fr - économie (disclipline)](https://fr.wikipedia.org/wiki/%C3%89conomie_(discipline))) as a scientific discipline and _économie_ as an area ([Wikipedia fr - économie (disclipline)](https://fr.wikipedia.org/wiki/%C3%89conomie_(activit%C3%A9_humaine))).
 
 The Wikipedia definition on "economics" is clearer: 
 
