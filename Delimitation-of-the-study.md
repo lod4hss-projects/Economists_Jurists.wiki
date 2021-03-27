@@ -2,7 +2,7 @@ It is important to define a population's boundaries, to distinguish who is insid
 
 # Economist
 
-We will start by defining the word **_economist_**. First of all, we can read Cambridge dictionary's definition:
+We will start by defining the word **"_economist_"**. First of all, we can read Cambridge dictionary's definition:
 
 > “a person who studies or has a special **knowledge of economics**.” ([Cambridge dictionary - economist](https://dictionary.cambridge.org/dictionary/english/economist))
 
