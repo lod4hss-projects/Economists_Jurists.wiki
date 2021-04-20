@@ -1,4 +1,4 @@
-1. collect a maximum of people from [DBpedia](https://www.dbpedia.org/) and [BnF Data](https://data.bnf.fr/) through [SPARQL](https://www.w3.org/TR/rdf-sparql-query/) queries.
+1. collect a maximum of people from [DBpedia](https://www.dbpedia.org/), [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) and [BnF Data](https://data.bnf.fr/) through [SPARQL](https://www.w3.org/TR/rdf-sparql-query/) queries.
 
 2. Merge with [Python](https://www.python.org/) language the both datasets
 
